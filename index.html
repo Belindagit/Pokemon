@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Pokedex</title>
+   <link rel="icon" type="image/svg+xml" href="favicon.svg">
+   <link rel="stylesheet" href="style.css">
+   <script src="storageFunctions.js" defer></script>
+   <script src="script.js" defer></script>
+</head>
+
+<body>
+   <h1>Pokedex</h1>
+   <main>
+      <div class="sort-buttons">
+         <button id="tri-id" class="active">Trier par id</button>
+         <button id="tri-nom">Trier par nom</button>
+         <button id="tri-attaque">Trier par attaque</button>
+         <button id="voir-favoris">Voir les favoris</button>
+         <button id="voir-tous" hidden>Voir tous</button>
+
+      </div>
+   <div class="filters">
+    <input type="text" id="recherche" placeholder="Rechercher…">
+      <select id="filtre-type">
+    <option value="">Tous</option>
+    <option value="fire">Feu</option>
+    <option value="water">Eau</option>
+    <option value="grass">Plante</option>
+    <option value="electric">Électrik</option>
+  </select>
+</div>
+      <ul id="pokedex">
+      </ul>
+   </main>
+</body>
+
+</html>
